@@ -1,0 +1,3 @@
+On Nov 8 2026 I created v1.0 on modrinth there is planned to be 1.1 and more versions to come in the future.
+
+I came up with this Combination mod because I think it would be the best mod iv ever made! I'm hoping a lot's or even one Person to download my mod one day and enjoy the. iv made this mod to make people happy or maybe create a YouTube video about my mod or a Showcase. if you downloaded the mod or looking at this page download the mod if you are looking at this page
